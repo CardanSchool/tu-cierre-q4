@@ -1,0 +1,14 @@
+{
+  "name": "tu-cierre-q4",
+  "version": "0.1.0",
+  "description": "El documento de cierre del Q4 de tu producto, con su resumen para mandar, hecho por tu asistente con tus datos.",
+  "license": "MIT",
+  "author": "Cardan School",
+  "homepage": "https://github.com/CardanSchool/tu-cierre-q4#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/CardanSchool/tu-cierre-q4.git" },
+  "keywords": ["quarterly-review", "okr", "product-management", "ai-agents", "agents-md", "claude-code", "no-dependencies"],
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" }
+}
